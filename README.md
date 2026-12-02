@@ -11,7 +11,7 @@ Lantern is the interactive counterpart to Snowpack. Where Snowpack compiles stat
 
 ---
 
-## Why "Lantern"? (The Lore)
+## Why "Lantern"?
 
 > **lantern** (`/ˈlæn.tərn/`) — *noun:* A storm-proof, glass-shielded flame carried by hand through polar darkness, casting warm, revealing light on intricate mechanisms and icy footpaths.
 

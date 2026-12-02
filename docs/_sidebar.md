@@ -1,6 +1,6 @@
 - **Overview**
   - [Introduction](README.md)
-  - [Why Lantern?](README.md#why-lantern-the-lore)
+  - [Why Lantern?](README.md#why-lantern)
   - [Core Principles](README.md#core-principles)
   - [Widget Ecosystem](README.md#widget-ecosystem)
 
